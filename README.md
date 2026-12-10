@@ -11,3 +11,5 @@
 <p align="center">• I'd prefer that other DW fans to not interact unless youre a actual normal human being 
 
 <p align="center">• Ships dni please.
+
+<p align="center">• She/her pronouns only, trans male to female 
